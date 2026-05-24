@@ -1,0 +1,1143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Further Reading — Light in Art &amp; Culture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #1a1612;
+    --ink-soft: #4a4339;
+    --ink-softer: #7a6f60;
+    --paper: #f5efe4;
+    --paper-warm: #ede4d3;
+    --paper-card: #faf6ec;
+    --gold: #b8893a;
+    --glow: #f4c95d;
+    --line: rgba(26, 22, 18, 0.18);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--paper); color: var(--ink); }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse 80% 50% at 50% 0%, rgba(244, 201, 93, 0.18), transparent 70%),
+      var(--paper);
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 56px 32px 96px; }
+  a { color: inherit; }
+
+  /* Top nav back */
+  .back {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: 'IBM Plex Mono', monospace; font-size: 11px;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--ink-soft); text-decoration: none;
+    padding-bottom: 18px;
+  }
+  .back:hover { color: var(--gold); }
+
+  /* Header */
+  header {
+    padding-bottom: 32px; margin-bottom: 48px;
+    border-bottom: 1px solid var(--line);
+  }
+  .eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--ink-soft); margin-bottom: 16px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .eyebrow .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--gold); box-shadow: 0 0 14px var(--glow);
+  }
+  h1 {
+    font-family: 'Fraunces', serif; font-weight: 400;
+    font-size: clamp(40px, 5.5vw, 72px);
+    line-height: 1; letter-spacing: -0.02em;
+  }
+  h1 em { font-style: italic; font-weight: 300; color: var(--gold); }
+  .lede {
+    margin-top: 22px; max-width: 62ch;
+    font-family: 'Fraunces', serif; font-weight: 300;
+    font-size: 19px; line-height: 1.5; color: var(--ink-soft);
+    text-wrap: pretty;
+  }
+
+  /* Index of topics */
+  .topic-index {
+    margin: 28px 0 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px 18px;
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: rgba(255,255,255,0.4);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+  }
+  .topic-index a {
+    text-decoration: none;
+    color: var(--ink-soft);
+    display: flex; gap: 8px; padding: 4px 0;
+  }
+  .topic-index a:hover { color: var(--gold); }
+  .topic-index .gn { color: var(--ink); font-weight: 500; }
+
+  /* Topic section */
+  section.topic {
+    padding: 36px 0;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 24px;
+  }
+  section.topic:last-child { border-bottom: 0; }
+
+  .topic-head {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 24px;
+    align-items: baseline;
+    margin-bottom: 8px;
+  }
+  .topic-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px; letter-spacing: 0.15em;
+    color: var(--gold); padding-top: 8px;
+  }
+  h2 {
+    font-family: 'Fraunces', serif; font-weight: 400;
+    font-size: 34px; line-height: 1.05; letter-spacing: -0.01em;
+  }
+  h2 em { font-style: italic; font-weight: 300; }
+  .topic-blurb {
+    grid-column: 2;
+    margin-top: 12px;
+    max-width: 60ch;
+    color: var(--ink-soft);
+    font-size: 15px;
+  }
+
+  /* Resource list */
+  ul.resources {
+    list-style: none;
+    margin-top: 26px;
+    margin-left: 104px;
+    display: grid;
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  ul.resources li {
+    background: var(--paper-card);
+    padding: 16px 20px;
+    display: grid;
+    grid-template-columns: 110px 1fr 90px;
+    align-items: baseline;
+    gap: 18px;
+    transition: background 0.2s;
+  }
+  ul.resources li:hover { background: #fff; }
+  .source {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--gold);
+    font-weight: 500;
+  }
+  .res-body { min-width: 0; }
+  .res-body a.title {
+    font-family: 'Fraunces', serif; font-weight: 400;
+    font-size: 18px; line-height: 1.25;
+    color: var(--ink); text-decoration: none;
+    display: block;
+  }
+  .res-body a.title:hover { color: var(--gold); }
+  .res-note {
+    margin-top: 4px;
+    font-size: 13px; color: var(--ink-soft); line-height: 1.45;
+    max-width: 60ch;
+  }
+  .res-link {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px; letter-spacing: 0.06em;
+    color: var(--ink-softer);
+    text-align: right;
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  ul.resources li:hover .res-link { color: var(--ink-soft); }
+
+  /* Footer */
+  footer {
+    margin-top: 60px; padding-top: 24px;
+    border-top: 1px solid var(--line);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px; letter-spacing: 0.06em;
+    color: var(--ink-soft);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 760px) {
+    .wrap { padding: 36px 20px 60px; }
+    .topic-index { grid-template-columns: 1fr; }
+    .topic-head { grid-template-columns: 1fr; gap: 4px; }
+    .topic-blurb { grid-column: 1; margin-left: 0; }
+    ul.resources { margin-left: 0; }
+    ul.resources li {
+      grid-template-columns: 1fr;
+      gap: 6px;
+    }
+    .source { color: var(--gold); }
+    .res-link { text-align: left; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">← Back to reader</a>
+
+    <header>
+      <div class="eyebrow"><span class="dot"></span><span>Further reading · companion resources</span></div>
+      <h1>Light <em>in</em><br/>each art form.</h1>
+      <p class="lede">
+        Each section below collects resources on <i>how light is used</i> in one specific practice — the lamp behind the puppet screen, the key-light on the noir face, the oculus in the Pantheon, the ring flash on the model. Every link here is about light <i>as it operates inside</i> that art form, not the art form in general.
+      </p>
+      <p class="lede" style="font-size:14px; margin-top:14px; color:var(--ink-softer);">
+        Sources prioritise museum essays (Tate, MoMA, The Met, Smarthistory), Britannica, peer-reviewed journals and academic publishers. Wikipedia is used only where it remains the standard reference — for technical lighting hardware (softbox, gobo, ring flash) and specific festivals where no comparable academic entry exists.
+      </p>
+
+      <p class="lede" style="font-size:13px; margin-top:10px; padding:12px 16px; border-left:3px solid var(--gold); background:rgba(244,201,93,0.10); color:var(--ink); border-radius:0 4px 4px 0;">
+        <b style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold);">If a link won’t load —</b><br/>
+        Some Smarthistory or museum URLs may be region-blocked at your school. If a link doesn’t open, copy the article title into Google with the source name (e.g. “Britannica Caravaggio Calling of St Matthew” or “Tate Dan Flavin”). Equivalent academic essays nearly always exist on Britannica, The Met Heilbrunn Timeline, Tate, MoMA, or Khan Academy.
+      </p>
+
+      <nav class="topic-index" aria-label="Topics">
+        <a href="#g01"><span class="gn">01</span>Shadow &amp; Light</a>
+        <a href="#g02"><span class="gn">02</span>Photography</a>
+        <a href="#g03"><span class="gn">03</span>Film Noir Lighting</a>
+        <a href="#g04"><span class="gn">04</span>Sacred Light</a>
+        <a href="#g05"><span class="gn">05</span>Stage Lighting</a>
+        <a href="#g06"><span class="gn">06</span>Light of Beauty</a>
+        <a href="#g07"><span class="gn">07</span>Light in Architecture</a>
+        <a href="#g08"><span class="gn">08</span>Neon &amp; Urban Light</a>
+        <a href="#g09"><span class="gn">09</span>Festivals of Light</a>
+      </nav>
+    </header>
+
+    <!-- ───────────── GROUP 01 ───────────── -->
+    <section class="topic" id="g01">
+      <div class="topic-head">
+        <div class="topic-num">GROUP 01</div>
+        <h2>Light <em>in</em> Shadow Puppetry</h2>
+        <p class="topic-blurb">A single oil lamp, a stretched screen, a leather puppet — the oldest deliberate use of light to make a story.</p>
+      </div>
+      <ul class="resources">
+        <li>
+          <span class="source">UNESCO</span>
+          <div class="res-body">
+            <a class="title" href="https://ich.unesco.org/en/RL/wayang-puppet-theatre-00063" target="_blank" rel="noopener">Wayang puppet theatre — Indonesia</a>
+            <p class="res-note">Official UNESCO Intangible Cultural Heritage entry. Concise institutional overview with images and video.</p>
+          </div>
+          <a class="res-link" href="https://ich.unesco.org/en/RL/wayang-puppet-theatre-00063" target="_blank" rel="noopener">ich.unesco.org ↗</a>
+        </li>
+        <li>
+          <span class="source">UNESCO</span>
+          <div class="res-body">
+            <a class="title" href="https://ich.unesco.org/en/RL/chinese-shadow-puppetry-00421" target="_blank" rel="noopener">Chinese shadow puppetry</a>
+            <p class="res-note">Heritage profile of the Chinese tradition — over 2,000 years of leather-and-lamp performance.</p>
+          </div>
+          <a class="res-link" href="https://ich.unesco.org/en/RL/chinese-shadow-puppetry-00421" target="_blank" rel="noopener">ich.unesco.org ↗</a>
+        </li>
+        <li>
+          <span class="source">UNESCO</span>
+          <div class="res-body">
+            <a class="title" href="https://ich.unesco.org/en/RL/sbek-thom-khmer-shadow-theatre-00108" target="_blank" rel="noopener">Sbek Thom — Khmer shadow theatre</a>
+            <p class="res-note">Cambodia's sacred large-puppet form, performed only on auspicious occasions.</p>
+          </div>
+          <a class="res-link" href="https://ich.unesco.org/en/RL/sbek-thom-khmer-shadow-theatre-00108" target="_blank" rel="noopener">ich.unesco.org ↗</a>
+        </li>
+        <li>
+          <span class="source">UNESCO</span>
+          <div class="res-body">
+            <a class="title" href="https://ich.unesco.org/en/RL/karagoz-00393" target="_blank" rel="noopener">Karagöz — Turkish shadow play</a>
+            <p class="res-note">The Ottoman-era comic shadow theatre and its two principal characters.</p>
+          </div>
+          <a class="res-link" href="https://ich.unesco.org/en/RL/karagoz-00393" target="_blank" rel="noopener">ich.unesco.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Smarthistory</span>
+          <div class="res-body">
+            <a class="title" href="https://smarthistory.org/shadow-puppet-java/" target="_blank" rel="noopener">Shadow puppet, Java — Smarthistory</a>
+            <p class="res-note">Close reading of a single c. 1800 Javanese puppet from the British Museum collection — how colour, perforation and silhouette read against backlight.</p>
+          </div>
+          <a class="res-link" href="https://smarthistory.org/shadow-puppet-java/" target="_blank" rel="noopener">smarthistory.org ↗</a>
+        </li>
+<li>
+          <span class="source">Smithsonian</span>
+          <div class="res-body">
+            <a class="title" href="https://folklife.si.edu/magazine/javanese-wayang-kulit-contemporary-shadow-puppetry" target="_blank" rel="noopener">Javanese Wayang Kulit &amp; Contemporary Shadow Puppetry</a>
+            <p class="res-note">Smithsonian Folklife magazine essay on the dhalang's role and the form's modern evolution.</p>
+          </div>
+          <a class="res-link" href="https://folklife.si.edu/magazine/javanese-wayang-kulit-contemporary-shadow-puppetry" target="_blank" rel="noopener">folklife.si.edu ↗</a>
+        </li>
+        <li>
+          <span class="source">Britannica</span>
+          <div class="res-body">
+            <a class="title" href="https://www.britannica.com/art/wayang" target="_blank" rel="noopener">Wayang — Britannica overview</a>
+            <p class="res-note">Encyclopedic summary of origins, technique, and cultural significance.</p>
+          </div>
+          <a class="res-link" href="https://www.britannica.com/art/wayang" target="_blank" rel="noopener">britannica.com ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/8zQjqd9vcNU" target="_blank" rel="noopener">Video — shadow puppetry</a>
+            <p class="res-note">Shadow-puppetry performance footage or documentary.</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/8zQjqd9vcNU" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ───────────── GROUP 02 ───────────── -->
+    <section class="topic" id="g02">
+      <div class="topic-head">
+        <div class="topic-num">GROUP 02</div>
+        <h2>Light <em>in</em> Photography</h2>
+        <p class="topic-blurb">Photo-graph: literally <i>drawing with light</i>. Exposure, chiaroscuro, the golden hour, the photogram. Every photograph is a record of how light fell.</p>
+      </div>
+      <ul class="resources">
+        <li>
+          <span class="source">Tate</span>
+          <div class="res-body">
+            <a class="title" href="https://www.tate.org.uk/tate-etc/issue-43-summer-2018/barbara-kasten-through-lens-abstraction" target="_blank" rel="noopener">Barbara Kasten — through the lens of abstraction</a>
+            <p class="res-note">Tate Etc essay on the American photographer who builds elaborate sculptural set-ups of mirrors, plexiglass and coloured gels in the studio — photography as the choreography of pure light.</p>
+          </div>
+          <a class="res-link" href="https://www.tate.org.uk/tate-etc/issue-43-summer-2018/barbara-kasten-through-lens-abstraction" target="_blank" rel="noopener">tate.org.uk ↗</a>
+        </li>
+        <li>
+          <span class="source">MoMA</span>
+          <div class="res-body">
+            <a class="title" href="https://www.moma.org/learn/moma_learning/themes/photography/cameraless-photography/" target="_blank" rel="noopener">Cameraless photography — photograms &amp; rayographs</a>
+            <p class="res-note">Man Ray, Moholy-Nagy and others making photographs without a camera — light directly on the paper.</p>
+          </div>
+          <a class="res-link" href="https://www.moma.org/learn/moma_learning/themes/photography/cameraless-photography/" target="_blank" rel="noopener">moma.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Tate</span>
+          <div class="res-body">
+            <a class="title" href="https://www.tate.org.uk/tate-etc/issue-33-spring-2015/out-light-shadows" target="_blank" rel="noopener">Out of light, shadows — Tate Etc</a>
+            <p class="res-note">Tate Etc essay on shadow and silhouette as photographic subjects in their own right — the absence of light as a primary image-making material.</p>
+          </div>
+          <a class="res-link" href="https://www.tate.org.uk/tate-etc/issue-33-spring-2015/out-light-shadows" target="_blank" rel="noopener">tate.org.uk ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Light_painting" target="_blank" rel="noopener">Light painting</a>
+            <p class="res-note">A long-exposure technique in which the photographer draws into the dark with a moving light source — the camera records only the light's path.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Light_painting" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Tate</span>
+          <div class="res-body">
+            <a class="title" href="https://www.tate.org.uk/art/art-terms/p/photography/cruel-and-tender" target="_blank" rel="noopener">Cruel &amp; Tender — the real in 20th-century photography</a>
+            <p class="res-note">Tate's term-page on the documentary tradition that uses unflinching available light to record the world — from August Sander to Diane Arbus.</p>
+          </div>
+          <a class="res-link" href="https://www.tate.org.uk/art/art-terms/p/photography/cruel-and-tender" target="_blank" rel="noopener">tate.org.uk ↗</a>
+        </li>
+        <li>
+          <span class="source">The Met</span>
+          <div class="res-body">
+            <a class="title" href="https://www.metmuseum.org/toah/hd/dagu/hd_dagu.htm" target="_blank" rel="noopener">The Daguerreotype — fixing light on a plate</a>
+            <p class="res-note">The first photographic process: a polished silver surface darkened by exposure to light.</p>
+          </div>
+          <a class="res-link" href="https://www.metmuseum.org/toah/hd/dagu/hd_dagu.htm" target="_blank" rel="noopener">metmuseum.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Tate</span>
+          <div class="res-body">
+            <a class="title" href="https://www.tate.org.uk/art/art-terms/chiaroscuro" target="_blank" rel="noopener">Chiaroscuro — light &amp; dark as form</a>
+            <p class="res-note">Tate's term-page on the Renaissance grammar of strong light/dark contrast — the underlying logic of all dramatic photographic lighting that follows.</p>
+          </div>
+          <a class="res-link" href="https://www.tate.org.uk/art/art-terms/chiaroscuro" target="_blank" rel="noopener">tate.org.uk ↗</a>
+        </li>
+        <li>
+          <span class="source">TED</span>
+          <div class="res-body">
+            <a class="title" href="https://www.ted.com/talks/fabian_oefner_psychedelic_science" target="_blank" rel="noopener">Fabian Oefner — Psychedelic science</a>
+            <p class="res-note">The Swiss photographer captures invisible phenomena — sound waves, magnetism, centrifugal force — using long-exposure and timed strobe technique. Light as scientific instrument.</p>
+          </div>
+          <a class="res-link" href="https://www.ted.com/talks/fabian_oefner_psychedelic_science" target="_blank" rel="noopener">ted.com ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://www.youtube.com/watch?v=OegBsiBrAwQ" target="_blank" rel="noopener">Video — light in photography</a>
+            <p class="res-note">Photography lighting documentary or technique walkthrough (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://www.youtube.com/watch?v=OegBsiBrAwQ" target="_blank" rel="noopener">youtube.com ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/H60uArsYu48" target="_blank" rel="noopener">Video — photography &amp; light technique</a>
+            <p class="res-note">Studio or documentary footage on how light is used in photography (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/H60uArsYu48" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/DY2Bd_RuUks" target="_blank" rel="noopener">Video — chiaroscuro: light &amp; shadow in painting</a>
+            <p class="res-note">Visual essay on chiaroscuro as the foundation of all dramatic light/dark composition — from Caravaggio onward.</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/DY2Bd_RuUks" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ───────────── GROUP 03 ───────────── -->
+    <section class="topic" id="g03">
+      <div class="topic-head">
+        <div class="topic-num">GROUP 03</div>
+        <h2>Light <em>in</em> Film Noir</h2>
+        <p class="topic-blurb">Low-key, high-contrast, single-source, venetian-blind. The genre defined by what it doesn't light — a moral geometry drawn in cast shadow.</p>
+      </div>
+      <ul class="resources">
+        <li>
+          <span class="source">Britannica</span>
+          <div class="res-body">
+            <a class="title" href="https://www.britannica.com/art/film-noir" target="_blank" rel="noopener">Film noir — Britannica</a>
+            <p class="res-note">Definition and survey, with cinematographers Gregg Toland, John F. Seitz, Karl Freund discussed.</p>
+          </div>
+          <a class="res-link" href="https://www.britannica.com/art/film-noir" target="_blank" rel="noopener">britannica.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Low-key_lighting" target="_blank" rel="noopener">Low-key lighting</a>
+            <p class="res-note">The single-source, high-contrast technique that defines noir: a hard key light, no fill, deep falloff to black. The most-named lighting style in cinema.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Low-key_lighting" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Smarthistory</span>
+          <div class="res-body">
+            <a class="title" href="https://smarthistory.org/hopper-nighthawks/" target="_blank" rel="noopener">Edward Hopper, Nighthawks — Smarthistory</a>
+            <p class="res-note">Hopper's diner painting — a sealed glass box of fluorescent light glowing into an otherwise pitch-black street. The image whose lighting became shorthand for the whole genre.</p>
+          </div>
+          <a class="res-link" href="https://smarthistory.org/hopper-nighthawks/" target="_blank" rel="noopener">smarthistory.org ↗</a>
+        </li>
+<li>
+          <span class="source">Art Institute</span>
+          <div class="res-body">
+            <a class="title" href="https://www.artic.edu/artworks/111628/nighthawks" target="_blank" rel="noopener">Edward Hopper, Nighthawks — Art Institute of Chicago</a>
+            <p class="res-note">Direct from the museum that owns the painting: a deep-zoom view of the diner's fluorescent glow against the pitch-black street. The image whose lighting became shorthand for the whole genre.</p>
+          </div>
+          <a class="res-link" href="https://www.artic.edu/artworks/111628/nighthawks" target="_blank" rel="noopener">artic.edu ↗</a>
+        </li>
+        <li>
+          <span class="source">Academic</span>
+          <div class="res-body">
+            <a class="title" href="https://www.filmmakersacademy.com/blog-film-noir-lighting/" target="_blank" rel="noopener">Film Noir Lighting — technical breakdown</a>
+            <p class="res-note">Practitioner walkthrough of low-key, high-contrast, and German Expressionist roots.</p>
+          </div>
+          <a class="res-link" href="https://www.filmmakersacademy.com/blog-film-noir-lighting/" target="_blank" rel="noopener">filmmakersacademy.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Britannica</span>
+          <div class="res-body">
+            <a class="title" href="https://www.britannica.com/art/chiaroscuro" target="_blank" rel="noopener">Chiaroscuro — Britannica</a>
+            <p class="res-note">Britannica's account of the Renaissance light/dark grammar, traced from Leonardo and Caravaggio to Rembrandt — the underlying logic of all noir lighting that follows.</p>
+          </div>
+          <a class="res-link" href="https://www.britannica.com/art/chiaroscuro" target="_blank" rel="noopener">britannica.com ↗</a>
+        </li>
+        <li>
+          <span class="source">TED</span>
+          <div class="res-body">
+            <a class="title" href="https://www.ted.com/speakers/danielle_feinberg" target="_blank" rel="noopener">Danielle Feinberg — Pixar's director of photography for lighting</a>
+            <p class="res-note">How Pixar's lead lighting artist uses key, fill, rim and bounce light to make pixels feel emotionally true — the same grammar of light noir cinematographers built, now in CGI.</p>
+          </div>
+          <a class="res-link" href="https://www.ted.com/speakers/danielle_feinberg" target="_blank" rel="noopener">ted.com ↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ───────────── GROUP 04 ───────────── -->
+    <section class="topic" id="g04">
+      <div class="topic-head">
+        <div class="topic-num">GROUP 04</div>
+        <h2>Light <em>in</em> Sacred Art</h2>
+        <p class="topic-blurb">Stained glass, the oculus, the halo, the votive candle, James Turrell's skyspaces. Across faiths, light is the most ancient symbol of the divine made visible.</p>
+      </div>
+      <ul class="resources">
+        <li>
+          <span class="source">Smarthistory</span>
+          <div class="res-body">
+            <a class="title" href="https://smarthistory.org/birth-of-the-gothic-abbot-suger-and-the-ambulatory-at-st-denis/" target="_blank" rel="noopener">Birth of the Gothic — Abbot Suger at St-Denis</a>
+            <p class="res-note">The 12th-century moment when light theology became architecture — Suger's rebuilt ambulatory dissolves the wall into stained glass.</p>
+          </div>
+          <a class="res-link" href="https://smarthistory.org/birth-of-the-gothic-abbot-suger-and-the-ambulatory-at-st-denis/" target="_blank" rel="noopener">smarthistory.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Smarthistory</span>
+          <div class="res-body">
+            <a class="title" href="https://smarthistory.org/caravaggio-calling-of-st-matthew/" target="_blank" rel="noopener">Caravaggio, The Calling of St Matthew</a>
+            <p class="res-note">Tenebrism as theology — the raking shaft of light as the visible call of divine grace.</p>
+          </div>
+          <a class="res-link" href="https://smarthistory.org/caravaggio-calling-of-st-matthew/" target="_blank" rel="noopener">smarthistory.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Smarthistory</span>
+          <div class="res-body">
+            <a class="title" href="https://smarthistory.org/the-great-mosque-of-cordoba/" target="_blank" rel="noopener">The Great Mosque of Córdoba</a>
+            <p class="res-note">How filtered Andalusian daylight transforms a forest of arches into a single shimmering space of prayer.</p>
+          </div>
+          <a class="res-link" href="https://smarthistory.org/the-great-mosque-of-cordoba/" target="_blank" rel="noopener">smarthistory.org ↗</a>
+        </li>
+        <li>
+          <span class="source">The Met</span>
+          <div class="res-body">
+            <a class="title" href="https://www.metmuseum.org/toah/hd/glas/hd_glas.htm" target="_blank" rel="noopener">Stained Glass in Medieval Europe</a>
+            <p class="res-note">Heilbrunn Timeline essay on Gothic stained glass as instructional and devotional medium.</p>
+          </div>
+          <a class="res-link" href="https://www.metmuseum.org/toah/hd/glas/hd_glas.htm" target="_blank" rel="noopener">metmuseum.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Turrell</span>
+          <div class="res-body">
+            <a class="title" href="https://jamesturrell.com/about/introduction/" target="_blank" rel="noopener">James Turrell — Introduction</a>
+            <p class="res-note">The artist's own writing on light as material, from Skyspaces to Roden Crater.</p>
+          </div>
+          <a class="res-link" href="https://jamesturrell.com/about/introduction/" target="_blank" rel="noopener">jamesturrell.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Halo_(religious_iconography)" target="_blank" rel="noopener">Halo — religious iconography</a>
+            <p class="res-note">Cross-cultural survey of the luminous ring as marker of sanctity, from Buddhism to Christian icons.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Halo_(religious_iconography)" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ───────────── GROUP 05 ───────────── -->
+    <section class="topic" id="g05">
+      <div class="topic-head">
+        <div class="topic-num">GROUP 05</div>
+        <h2>Light <em>on</em> Stage</h2>
+        <p class="topic-blurb">From Greek daylight to gas, limelight, electricity, LED. Adolphe Appia onward, lighting designers have shaped attention, mood, and meaning in real time.</p>
+      </div>
+      <ul class="resources">
+        <li>
+          <span class="source">Britannica</span>
+          <div class="res-body">
+            <a class="title" href="https://www.britannica.com/art/stage-lighting" target="_blank" rel="noopener">Stage lighting — Britannica</a>
+            <p class="res-note">Complete history of stagecraft illumination: candle, oil, gas, limelight, electricity, LED.</p>
+          </div>
+          <a class="res-link" href="https://www.britannica.com/art/stage-lighting" target="_blank" rel="noopener">britannica.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Britannica</span>
+          <div class="res-body">
+            <a class="title" href="https://www.britannica.com/biography/Adolphe-Appia" target="_blank" rel="noopener">Adolphe Appia — father of modern stage lighting</a>
+            <p class="res-note">Britannica's biographical entry on the Swiss theorist (1862–1928) whose <i>La Mise en scène du drame Wagnérien</i> first argued light should be the primary unifying element of theatrical design.</p>
+          </div>
+          <a class="res-link" href="https://www.britannica.com/biography/Adolphe-Appia" target="_blank" rel="noopener">britannica.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Britannica</span>
+          <div class="res-body">
+            <a class="title" href="https://www.britannica.com/technology/limelight" target="_blank" rel="noopener">Limelight — the original spotlight</a>
+            <p class="res-note">Britannica's entry on the intense white light produced by burning quicklime, used in 19th-century theatre — origin of "in the limelight."</p>
+          </div>
+          <a class="res-link" href="https://www.britannica.com/technology/limelight" target="_blank" rel="noopener">britannica.com ↗</a>
+        </li>
+<li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Jennifer_Tipton" target="_blank" rel="noopener">Jennifer Tipton — lighting designer</a>
+            <p class="res-note">MacArthur Fellow and one of the most influential living designers of light for dance and theatre.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Jennifer_Tipton" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Gobo_(lighting)" target="_blank" rel="noopener">Gobo — patterned light</a>
+            <p class="res-note">The metal or glass cutout placed in front of a stage light to throw a pattern: leaves, window mullions, prison bars. How a single lamp pretends to be a whole world.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Gobo_(lighting)" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Theatre &amp; Performance Design</span>
+          <div class="res-body">
+            <a class="title" href="https://www.tandfonline.com/doi/full/10.1080/23322551.2015.1024975" target="_blank" rel="noopener">A 'choréographie' of light and space — Appia &amp; the first scenographic turn</a>
+            <p class="res-note">Peer-reviewed journal article (Taylor &amp; Francis) reappraising Appia's contribution to lighting design — traces the line to Turrell and Eliasson.</p>
+          </div>
+          <a class="res-link" href="https://www.tandfonline.com/doi/full/10.1080/23322551.2015.1024975" target="_blank" rel="noopener">tandfonline.com ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/0_KCXM3gHF8" target="_blank" rel="noopener">Video — light in performance / stage installation</a>
+            <p class="res-note">Performance or installation where light functions as a co-performer (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/0_KCXM3gHF8" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/6NvtYdBFnR4" target="_blank" rel="noopener">Video — stage lighting</a>
+            <p class="res-note">Stage lighting documentary or design walkthrough (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/6NvtYdBFnR4" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">ArchDaily</span>
+          <div class="res-body">
+            <a class="title" href="https://www.archdaily.com/1021300/light-as-an-active-participant-in-space-robert-wilsons-minimalist-approach-to-stage-lighting" target="_blank" rel="noopener">Light as active participant — Robert Wilson's minimalist stage lighting</a>
+            <p class="res-note">ArchDaily analysis of how Wilson treats light as a co-actor of equal weight to the performers — architectural pools, slow fades, scale shifts.</p>
+          </div>
+          <a class="res-link" href="https://www.archdaily.com/1021300/light-as-an-active-participant-in-space-robert-wilsons-minimalist-approach-to-stage-lighting" target="_blank" rel="noopener">archdaily.com ↗</a>
+        </li>
+        <li>
+          <span class="source">LightSky</span>
+          <div class="res-body">
+            <a class="title" href="https://en.lightsky.com.cn/blog/stage-lighting-and-makeup/" target="_blank" rel="noopener">Stage lighting and makeup</a>
+            <p class="res-note">How lighting designers and makeup artists coordinate so a performer's face still reads under coloured wash, strobe, and silhouette — the stage-lighting crossover into beauty work.</p>
+          </div>
+          <a class="res-link" href="https://en.lightsky.com.cn/blog/stage-lighting-and-makeup/" target="_blank" rel="noopener">lightsky.com.cn ↗</a>
+        </li>
+        <li>
+          <span class="source">TED</span>
+          <div class="res-body">
+            <a class="title" href="https://www.ted.com/talks/kaki_king_a_musical_escape_into_a_world_of_light_and_color" target="_blank" rel="noopener">Kaki King — A musical escape into a world of light and color</a>
+            <p class="res-note">The guitarist performs onto a screen mapped to her instrument — light projection responding to her playing in real time. Stage lighting as duet partner.</p>
+          </div>
+          <a class="res-link" href="https://www.ted.com/talks/kaki_king_a_musical_escape_into_a_world_of_light_and_color" target="_blank" rel="noopener">ted.com ↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ───────────── GROUP 06 ───────────── -->
+    <section class="topic" id="g06">
+      <div class="topic-head">
+        <div class="topic-num">GROUP 06</div>
+        <h2>Light <em>in</em> Fashion &amp; Beauty</h2>
+        <p class="topic-blurb">Studio softboxes, ring lights, runway washes, golden-hour skin. Lighting doesn't just record beauty — it constructs whose face counts as beautiful in the first place.</p>
+      </div>
+      <ul class="resources">
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Beauty_dish" target="_blank" rel="noopener">Beauty dish — the namesake of beauty lighting</a>
+            <p class="res-note">The shallow parabolic reflector that gives beauty work its signature look: crisp, wraparound, with a sharp catchlight in the eye and softly modelled cheekbone shadow.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Beauty_dish" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Ring_flash" target="_blank" rel="noopener">Ring flash &amp; ring light</a>
+            <p class="res-note">The circular light surrounding the lens — the source of the famous donut catchlight in fashion editorials and modern selfie/influencer beauty.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Ring_flash" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Atmosfera</span>
+          <div class="res-body">
+            <a class="title" href="https://www.atmosferamag.it/visionary-lighting-design-5-recent-fashion-runways/" target="_blank" rel="noopener">Visionary lighting design — 5 recent fashion runways</a>
+            <p class="res-note">How major fashion houses now treat the runway as a lighting installation in its own right — strobes, projection, blackouts, mood-defining cue sheets.</p>
+          </div>
+          <a class="res-link" href="https://www.atmosferamag.it/visionary-lighting-design-5-recent-fashion-runways/" target="_blank" rel="noopener">atmosferamag.it ↗</a>
+        </li>
+        <li>
+          <span class="source">PetaPixel</span>
+          <div class="res-body">
+            <a class="title" href="https://petapixel.com/2012/05/16/fashion-photos-of-models-wearing-light-painted-dresses/" target="_blank" rel="noopener">Models wearing light-painted dresses</a>
+            <p class="res-note">Long-exposure fashion shoot in which the "dresses" are made entirely of light traced through the air — pure intersection of light-painting technique and fashion photography.</p>
+          </div>
+          <a class="res-link" href="https://petapixel.com/2012/05/16/fashion-photos-of-models-wearing-light-painted-dresses/" target="_blank" rel="noopener">petapixel.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Softbox" target="_blank" rel="noopener">Softbox — the studio's diffused light</a>
+            <p class="res-note">The fabric enclosure that turns a hard strobe into a flattering, even, skin-smoothing light. Fashion's everyday workhorse.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Softbox" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Shirley_card" target="_blank" rel="noopener">Shirley card — fashion film's racial bias</a>
+            <p class="res-note">The Kodak reference card calibrated only to pale skin — how the chemistry of colour film built a single tone of skin into the very meaning of "correctly lit."</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Shirley_card" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Conversation</span>
+          <div class="res-body">
+            <a class="title" href="https://theconversation.com/beauty-standards-are-set-by-the-white-gaze-its-time-to-decolonise-them-155840" target="_blank" rel="noopener">Beauty lighting &amp; the white gaze</a>
+            <p class="res-note">How fashion photography's lighting setups and film stocks have historically been engineered around — and for — whiteness.</p>
+          </div>
+          <a class="res-link" href="https://theconversation.com/beauty-standards-are-set-by-the-white-gaze-its-time-to-decolonise-them-155840" target="_blank" rel="noopener">theconversation.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Tate</span>
+          <div class="res-body">
+            <a class="title" href="https://www.tate.org.uk/art/artists/zanele-muholi-20518" target="_blank" rel="noopener">Zanele Muholi — re-lighting Black beauty</a>
+            <p class="res-note">The South African visual activist whose hyper-contrasted self-portraits push the blacks of the print past the limits of conventional studio lighting.</p>
+          </div>
+          <a class="res-link" href="https://www.tate.org.uk/art/artists/zanele-muholi-20518" target="_blank" rel="noopener">tate.org.uk ↗</a>
+        </li>
+        <li>
+          <span class="source">MoMA</span>
+          <div class="res-body">
+            <a class="title" href="https://www.moma.org/artists/4498" target="_blank" rel="noopener">Richard Avedon — the white-seamless light</a>
+            <p class="res-note">The fashion photographer who stripped everything to a single flat white background and one front-facing light — defining the look of beauty editorial for half a century.</p>
+          </div>
+          <a class="res-link" href="https://www.moma.org/artists/4498" target="_blank" rel="noopener">moma.org ↗</a>
+        </li>
+        <li>
+          <span class="source">ResearchGate</span>
+          <div class="res-body">
+            <a class="title" href="https://www.researchgate.net/publication/371924163_INTEGRATING_LIGHT_ELEMENTS_IN_FASHION_PRACTICE-BASED_DESIGN_APPROACH" target="_blank" rel="noopener">Integrating light elements in fashion — a practice-based design approach</a>
+            <p class="res-note">Peer-reviewed academic paper on incorporating LEDs, fibre optics and light-reactive materials directly into garments.</p>
+          </div>
+          <a class="res-link" href="https://www.researchgate.net/publication/371924163_INTEGRATING_LIGHT_ELEMENTS_IN_FASHION_PRACTICE-BASED_DESIGN_APPROACH" target="_blank" rel="noopener">researchgate.net ↗</a>
+        </li>
+        <li>
+          <span class="source">BeautyMatter</span>
+          <div class="res-body">
+            <a class="title" href="https://beautymatter.com/articles/radiance-delighting-in-beauty" target="_blank" rel="noopener">Radiance — delighting in beauty</a>
+            <p class="res-note">Beauty-industry essay on "radiance" as the dominant aesthetic of contemporary beauty marketing — light reflecting off skin as the language of health, youth, and desirability.</p>
+          </div>
+          <a class="res-link" href="https://beautymatter.com/articles/radiance-delighting-in-beauty" target="_blank" rel="noopener">beautymatter.com ↗</a>
+        </li>
+        <li>
+          <span class="source">EMS Events</span>
+          <div class="res-body">
+            <a class="title" href="https://www.ems-events.co.uk/creative-fashion-show-lighting-tips-ideas" target="_blank" rel="noopener">Creative fashion show lighting — tips &amp; ideas</a>
+            <p class="res-note">Practical industry guide to runway lighting design: pin-spots, washes, blackouts, colour temperature, and how each cue shapes the audience reading of a garment.</p>
+          </div>
+          <a class="res-link" href="https://www.ems-events.co.uk/creative-fashion-show-lighting-tips-ideas" target="_blank" rel="noopener">ems-events.co.uk ↗</a>
+        </li>
+        <li>
+          <span class="source">Medium</span>
+          <div class="res-body">
+            <a class="title" href="https://surgingfashion.medium.com/how-important-is-lighting-in-fashion-shows-36eb0ccc0551" target="_blank" rel="noopener">How important is lighting in fashion shows?</a>
+            <p class="res-note">Long-read on the role of lighting designers in defining mood, drama and pace at major fashion weeks.</p>
+          </div>
+          <a class="res-link" href="https://surgingfashion.medium.com/how-important-is-lighting-in-fashion-shows-36eb0ccc0551" target="_blank" rel="noopener">medium.com ↗</a>
+        </li>
+        <li>
+          <span class="source">BellaPierre</span>
+          <div class="res-body">
+            <a class="title" href="https://www.bellapierre.com/blog/the-science-of-light" target="_blank" rel="noopener">The science of light — in makeup</a>
+            <p class="res-note">How pigment, mica and pearl in cosmetics interact with light: reflection, refraction, and the optics of "glow."</p>
+          </div>
+          <a class="res-link" href="https://www.bellapierre.com/blog/the-science-of-light" target="_blank" rel="noopener">bellapierre.com ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/4GEfq_MeDQc" target="_blank" rel="noopener">Video — light in fashion</a>
+            <p class="res-note">Fashion lighting documentary or designer feature (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/4GEfq_MeDQc" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/BF4Ah1GVPzk" target="_blank" rel="noopener">Video — light in fashion</a>
+            <p class="res-note">Fashion lighting documentary or designer feature (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/BF4Ah1GVPzk" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/JXDd__gAw4E" target="_blank" rel="noopener">Video — light in fashion</a>
+            <p class="res-note">Fashion lighting documentary or designer feature (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/JXDd__gAw4E" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/X7IhT-reNnU" target="_blank" rel="noopener">Video — light in fashion &amp; beauty</a>
+            <p class="res-note">Fashion / beauty lighting documentary or technique walkthrough (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/X7IhT-reNnU" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/k9hAd3JQVwE" target="_blank" rel="noopener">Video — light in fashion</a>
+            <p class="res-note">Fashion lighting documentary or designer feature (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/k9hAd3JQVwE" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://www.youtube.com/watch?v=MDiysZ4eglc" target="_blank" rel="noopener">Video — light in beauty</a>
+            <p class="res-note">Beauty / lighting documentary or technique walkthrough (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://www.youtube.com/watch?v=MDiysZ4eglc" target="_blank" rel="noopener">youtube.com ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/jWGHfeh60sI" target="_blank" rel="noopener">Video — light in fashion / portrait</a>
+            <p class="res-note">Crossover light technique applicable to fashion, beauty and editorial photography (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/jWGHfeh60sI" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">TED</span>
+          <div class="res-body">
+            <a class="title" href="https://www.ted.com/talks/alexa_meade_your_body_is_my_canvas" target="_blank" rel="noopener">Alexa Meade — Your body is my canvas</a>
+            <p class="res-note">The artist paints directly onto skin and clothing so that, photographed under the right light, the 3D model appears as a flat 2D painting. The most literal collapse of body, paint and light.</p>
+          </div>
+          <a class="res-link" href="https://www.ted.com/talks/alexa_meade_your_body_is_my_canvas" target="_blank" rel="noopener">ted.com ↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ───────────── GROUP 07 ───────────── -->
+    <section class="topic" id="g07">
+      <div class="topic-head">
+        <div class="topic-num">GROUP 07</div>
+        <h2>Light <em>in</em> Architecture</h2>
+        <p class="topic-blurb">The Pantheon's oculus, Suger's stained glass, Kahn's Salk, Ando's cruciform slot. Architects design the sun as much as they design the wall.</p>
+      </div>
+      <ul class="resources">
+        <li>
+          <span class="source">Smarthistory</span>
+          <div class="res-body">
+            <a class="title" href="https://smarthistory.org/the-pantheon/" target="_blank" rel="noopener">The Pantheon, Rome</a>
+            <p class="res-note">Roman concrete dome and the 9-metre oculus that turns the entire building into a sundial — the most influential light-architecture in history.</p>
+          </div>
+          <a class="res-link" href="https://smarthistory.org/the-pantheon/" target="_blank" rel="noopener">smarthistory.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Tate</span>
+          <div class="res-body">
+            <a class="title" href="https://www.tate.org.uk/research/in-focus/cathedral/light-to-space" target="_blank" rel="noopener">Cathedral — light to space (Tate research)</a>
+            <p class="res-note">Tate in-focus research paper on the cathedral's translation of theological light into architectural volume.</p>
+          </div>
+          <a class="res-link" href="https://www.tate.org.uk/research/in-focus/cathedral/light-to-space" target="_blank" rel="noopener">tate.org.uk ↗</a>
+        </li>
+        <li>
+          <span class="source">ArchDaily</span>
+          <div class="res-body">
+            <a class="title" href="https://www.archdaily.com/915270/when-sunlight-meets-tadao-andos-concrete" target="_blank" rel="noopener">When sunlight meets Tadao Ando's concrete</a>
+            <p class="res-note">ArchDaily feature on Ando's signature move: rough-formed concrete walls cut by slot windows, so sunlight becomes the only ornament.</p>
+          </div>
+          <a class="res-link" href="https://www.archdaily.com/915270/when-sunlight-meets-tadao-andos-concrete" target="_blank" rel="noopener">archdaily.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Daylighting" target="_blank" rel="noopener">Daylighting — designing buildings around the sun</a>
+            <p class="res-note">The architectural discipline of admitting natural light into a building — skylights, clerestories, light wells, sun-tracking shades.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Daylighting" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Salk Institute</span>
+          <div class="res-body">
+            <a class="title" href="https://www.salk.edu/explore-salk-architecture-guide/" target="_blank" rel="noopener">Salk Institute architecture guide — Louis Kahn</a>
+            <p class="res-note">The institute's own architecture guide to Kahn's La Jolla campus: a Pacific-facing courtyard with a thin water channel calibrated to draw the eye to a horizon of light at sunset.</p>
+          </div>
+          <a class="res-link" href="https://www.salk.edu/explore-salk-architecture-guide/" target="_blank" rel="noopener">salk.edu ↗</a>
+        </li>
+        <li>
+          <span class="source">EBSCO</span>
+          <div class="res-body">
+            <a class="title" href="https://www.ebsco.com/research-starters/literature-and-writing/praise-shadows-junichiro-tanizaki" target="_blank" rel="noopener">Tanizaki — In Praise of Shadows</a>
+            <p class="res-note">EBSCO academic research-starter on Tanizaki Jun'ichirō's 1933 essay: a defence of dimness, candlelight, and the beauty of objects only half-seen — the canonical counterweight to Western bright-light modernism.</p>
+          </div>
+          <a class="res-link" href="https://www.ebsco.com/research-starters/literature-and-writing/praise-shadows-junichiro-tanizaki" target="_blank" rel="noopener">ebsco.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Oculus" target="_blank" rel="noopener">The oculus — the building's eye to the sun</a>
+            <p class="res-note">The circular opening in a dome or wall that admits a focused shaft of daylight. The Pantheon's is the most famous, but it's a recurring architectural device.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Oculus" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/C38qmNVwzd4" target="_blank" rel="noopener">Video — architecture &amp; light case study</a>
+            <p class="res-note">Case study of a building's light design (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/C38qmNVwzd4" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/a3b4PFS70CU" target="_blank" rel="noopener">Video — architecture &amp; light case study</a>
+            <p class="res-note">Case study of a building's light design (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/a3b4PFS70CU" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/V_wVi_Wl9fI" target="_blank" rel="noopener">Video — architecture &amp; light case study</a>
+            <p class="res-note">Architectural lighting walkthrough (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/V_wVi_Wl9fI" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/sgVa2D7rifw" target="_blank" rel="noopener">Video — architecture &amp; light case study</a>
+            <p class="res-note">Architectural lighting walkthrough (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/sgVa2D7rifw" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">TED</span>
+          <div class="res-body">
+            <a class="title" href="https://www.ted.com/talks/olafur_eliasson_playing_with_space_and_light" target="_blank" rel="noopener">Olafur Eliasson — Playing with space and light</a>
+            <p class="res-note">The Danish-Icelandic artist behind <i>The Weather Project</i> at Tate Modern walks through projects that bring sun, fog, water and reflection indoors. Light as an architectural material.</p>
+          </div>
+          <a class="res-link" href="https://www.ted.com/talks/olafur_eliasson_playing_with_space_and_light" target="_blank" rel="noopener">ted.com ↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ───────────── GROUP 08 ───────────── -->
+    <section class="topic" id="g08">
+      <div class="topic-head">
+        <div class="topic-num">GROUP 08</div>
+        <h2>Light <em>in</em> Neon &amp; Urban Art</h2>
+        <p class="topic-blurb">When the city became electric, light became a sign — commercial, queer, memorial, melancholic. From Hong Kong neon heritage to Dan Flavin's fluorescent tubes.</p>
+      </div>
+      <ul class="resources">
+        <li>
+          <span class="source">Smarthistory</span>
+          <div class="res-body">
+            <a class="title" href="https://smarthistory.org/dan-flavin/" target="_blank" rel="noopener">Dan Flavin — fluorescent light works (Smarthistory)</a>
+            <p class="res-note">How off-the-shelf fluorescent tubes became minimalist sculpture — the gallery itself bathed in pink, gold, green.</p>
+          </div>
+          <a class="res-link" href="https://smarthistory.org/dan-flavin/" target="_blank" rel="noopener">smarthistory.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Tate</span>
+          <div class="res-body">
+            <a class="title" href="https://www.tate.org.uk/art/artists/dan-flavin-1052" target="_blank" rel="noopener">Dan Flavin — fluorescent light works</a>
+            <p class="res-note">Tate's artist page for Flavin, who turned off-the-shelf fluorescent tubes into minimalist sculpture — the gallery itself bathed in pink, gold, green.</p>
+          </div>
+          <a class="res-link" href="https://www.tate.org.uk/art/artists/dan-flavin-1052" target="_blank" rel="noopener">tate.org.uk ↗</a>
+        </li>
+        <li>
+          <span class="source">Tate</span>
+          <div class="res-body">
+            <a class="title" href="https://www.tate.org.uk/research/tate-papers/08/replicas-of-laszlo-moholy-nagys-light-prop-busch-reisinger-museum-and-harvard-university-art-museums" target="_blank" rel="noopener">Moholy-Nagy — Light Prop for an Electric Stage</a>
+            <p class="res-note">Tate Papers research article on Moholy-Nagy's kinetic sculpture (1930) — a motorised assemblage of perforated metal and glass that throws moving light patterns around the room. A foundational work of light art.</p>
+          </div>
+          <a class="res-link" href="https://www.tate.org.uk/research/tate-papers/08/replicas-of-laszlo-moholy-nagys-light-prop-busch-reisinger-museum-and-harvard-university-art-museums" target="_blank" rel="noopener">tate.org.uk ↗</a>
+        </li>
+        <li>
+          <span class="source">Tate</span>
+          <div class="res-body">
+            <a class="title" href="https://www.tate.org.uk/art/artists/tracey-emin-2243" target="_blank" rel="noopener">Tracey Emin — Tate artist page</a>
+            <p class="res-note">Confessional neon scrawl: the artist's handwriting as bent glass tube.</p>
+          </div>
+          <a class="res-link" href="https://www.tate.org.uk/art/artists/tracey-emin-2243" target="_blank" rel="noopener">tate.org.uk ↗</a>
+        </li>
+        <li>
+          <span class="source">Guggenheim</span>
+          <div class="res-body">
+            <a class="title" href="https://www.guggenheim.org/artwork/artist/felix-gonzalez-torres" target="_blank" rel="noopener">Felix Gonzalez-Torres — Guggenheim</a>
+            <p class="res-note">Gonzalez-Torres's strings of bare lightbulbs — portable, fragile, intimate. Light as a private elegy.</p>
+          </div>
+          <a class="res-link" href="https://www.guggenheim.org/artwork/artist/felix-gonzalez-torres" target="_blank" rel="noopener">guggenheim.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Neon_sign" target="_blank" rel="noopener">Neon sign — history of the glowing tube</a>
+            <p class="res-note">Georges Claude's 1910 demonstration to the present-day signage of Hong Kong, Tokyo and Las Vegas. The technique, the gas, the colours.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Neon_sign" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Conversation</span>
+          <div class="res-body">
+            <a class="title" href="https://theconversation.com/how-light-pollution-is-changing-our-sense-of-place-127556" target="_blank" rel="noopener">How light pollution changes our sense of place</a>
+            <p class="res-note">When the city's glow erases the night sky, what does that do to belonging?</p>
+          </div>
+          <a class="res-link" href="https://theconversation.com/how-light-pollution-is-changing-our-sense-of-place-127556" target="_blank" rel="noopener">theconversation.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Tate</span>
+          <div class="res-body">
+            <a class="title" href="https://www.tate.org.uk/art/artists/bruce-nauman-1691" target="_blank" rel="noopener">Bruce Nauman — neon as language</a>
+            <p class="res-note">Tate's artist page for the American artist who bent neon tubes into circular phrases and self-portraits — sign-shop technique repurposed as conceptual art.</p>
+          </div>
+          <a class="res-link" href="https://www.tate.org.uk/art/artists/bruce-nauman-1691" target="_blank" rel="noopener">tate.org.uk ↗</a>
+        </li>
+        <li>
+          <span class="source">CORD</span>
+          <div class="res-body">
+            <a class="title" href="https://cordmagazine.com/art/light-art-the-beauty-of-illumination/" target="_blank" rel="noopener">Light art — the beauty of illumination</a>
+            <p class="res-note">Survey of contemporary light artists — from neon to projection mapping to immersive LED rooms — and how the genre became one of the dominant modes of 21st-century public art.</p>
+          </div>
+          <a class="res-link" href="https://cordmagazine.com/art/light-art-the-beauty-of-illumination/" target="_blank" rel="noopener">cordmagazine.com ↗</a>
+        </li>
+        <li>
+          <span class="source">PaperStar</span>
+          <div class="res-body">
+            <a class="title" href="https://paperstarlights.com/blogs/light-of-stars/emotional-power-of-illuminated-art" target="_blank" rel="noopener">The emotional power of illuminated art</a>
+            <p class="res-note">On why a glowing object hits differently from a lit object — the psychology of light as art's most affective material.</p>
+          </div>
+          <a class="res-link" href="https://paperstarlights.com/blogs/light-of-stars/emotional-power-of-illuminated-art" target="_blank" rel="noopener">paperstarlights.com ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/PnQv8Di8Ark" target="_blank" rel="noopener">Video — Dan Flavin documentary</a>
+            <p class="res-note">Documentary on the fluorescent-tube installations of Dan Flavin.</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/PnQv8Di8Ark" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/4XeSs9a1rLQ" target="_blank" rel="noopener">Video — walk-through light installation</a>
+            <p class="res-note">Immersive walk-through light installation — light as space, not object.</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/4XeSs9a1rLQ" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/PP2w8wGkAO0" target="_blank" rel="noopener">Video — urban neon &amp; light</a>
+            <p class="res-note">Neon and urban light environment documentary (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/PP2w8wGkAO0" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">TED</span>
+          <div class="res-body">
+            <a class="title" href="https://www.ted.com/speakers/leo_villareal" target="_blank" rel="noopener">Leo Villareal — light sculptor</a>
+            <p class="res-note">The artist behind <i>The Bay Lights</i> (San Francisco Bay Bridge) and London's <i>Illuminated River</i> — LED arrays driven by custom software, turning civic infrastructure into kinetic light works.</p>
+          </div>
+          <a class="res-link" href="https://www.ted.com/speakers/leo_villareal" target="_blank" rel="noopener">ted.com ↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ───────────── GROUP 09 ───────────── -->
+    <section class="topic" id="g09">
+      <div class="topic-head">
+        <div class="topic-num">GROUP 09</div>
+        <h2>Light <em>in</em> Southeast Asian Daily Life</h2>
+        <p class="topic-blurb">Loy Krathong, Yi Peng, Bon Om Touk, Vesak, Diwali. Across Southeast Asia, lit flame is offered to water, sky, ancestors, the Buddha — the everyday liturgy of light.</p>
+      </div>
+      <ul class="resources">
+        <li>
+          <span class="source">UNESCO</span>
+          <div class="res-body">
+            <a class="title" href="https://ich.unesco.org/en/RL/lantern-making-and-lantern-festival-culture-01867" target="_blank" rel="noopener">Lantern-making &amp; lantern festival culture</a>
+            <p class="res-note">UNESCO heritage entry on the craft and celebration of lanterns across the region.</p>
+          </div>
+          <a class="res-link" href="https://ich.unesco.org/en/RL/lantern-making-and-lantern-festival-culture-01867" target="_blank" rel="noopener">ich.unesco.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Sky_lantern" target="_blank" rel="noopener">Sky lantern — paper, flame, hot air</a>
+            <p class="res-note">The miniature hot-air balloon of oiled rice paper, lit from below and released into the night sky — central to Yi Peng, Mid-Autumn and many SE Asian celebrations.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Sky_lantern" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Conversation</span>
+          <div class="res-body">
+            <a class="title" href="https://theconversation.com/why-diwali-is-so-important-to-so-many-people-and-how-its-celebrated-around-the-world-193316" target="_blank" rel="noopener">Why Diwali matters — global celebration</a>
+            <p class="res-note">Festival of lights and its meaning across the Indian diaspora and Southeast Asia.</p>
+          </div>
+          <a class="res-link" href="https://theconversation.com/why-diwali-is-so-important-to-so-many-people-and-how-its-celebrated-around-the-world-193316" target="_blank" rel="noopener">theconversation.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Britannica</span>
+          <div class="res-body">
+            <a class="title" href="https://www.britannica.com/video/festival-people-Thailand-Loy-Krathong/-194409" target="_blank" rel="noopener">Loy Krathong — Thailand's festival of lights</a>
+            <p class="res-note">Britannica documentary on the annual floating of lotus-shaped offerings on rivers, lakes and canals.</p>
+          </div>
+          <a class="res-link" href="https://www.britannica.com/video/festival-people-Thailand-Loy-Krathong/-194409" target="_blank" rel="noopener">britannica.com ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Yi_Peng" target="_blank" rel="noopener">Yi Peng — sky lantern festival, Chiang Mai</a>
+            <p class="res-note">Lanna festival famously coinciding with Loi Krathong — thousands of paper lanterns released into the night sky.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Yi_Peng" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Wikipedia</span>
+          <div class="res-body">
+            <a class="title" href="https://en.wikipedia.org/wiki/Bon_Om_Touk" target="_blank" rel="noopener">Bon Om Touk — Cambodia's Water Festival</a>
+            <p class="res-note">The three-day festival on the Mekong with illuminated boats and candle offerings.</p>
+          </div>
+          <a class="res-link" href="https://en.wikipedia.org/wiki/Bon_Om_Touk" target="_blank" rel="noopener">wikipedia.org ↗</a>
+        </li>
+        <li>
+          <span class="source">Britannica</span>
+          <div class="res-body">
+            <a class="title" href="https://www.britannica.com/topic/Vesak" target="_blank" rel="noopener">Vesak — Buddha's Birthday, with lanterns</a>
+            <p class="res-note">Britannica's entry on the most significant Buddhist holiday, observed across SE Asia with lantern processions.</p>
+          </div>
+          <a class="res-link" href="https://www.britannica.com/topic/Vesak" target="_blank" rel="noopener">britannica.com ↗</a>
+        </li>
+        <li>
+          <span class="source">YouTube</span>
+          <div class="res-body">
+            <a class="title" href="https://youtu.be/pmDF4gThuaE" target="_blank" rel="noopener">Video — SE Asian festival of light</a>
+            <p class="res-note">Documentary or footage of a Southeast Asian light festival (please refine title as needed).</p>
+          </div>
+          <a class="res-link" href="https://youtu.be/pmDF4gThuaE" target="_blank" rel="noopener">youtu.be ↗</a>
+        </li>
+        <li>
+          <span class="source">TED</span>
+          <div class="res-body">
+            <a class="title" href="https://www.ted.com/talks/cai_guo_qiang_a_firework_ladder_to_the_sky_and_the_magic_of_explosive_art" target="_blank" rel="noopener">Cai Guo-Qiang — A firework ladder to the sky</a>
+            <p class="res-note">The Chinese artist on his <i>Sky Ladder</i> — a 500-metre fuse-and-fireworks staircase climbing into dawn over his home village. Gunpowder, light and ancestral ritual.</p>
+          </div>
+          <a class="res-link" href="https://www.ted.com/talks/cai_guo_qiang_a_firework_ladder_to_the_sky_and_the_magic_of_explosive_art" target="_blank" rel="noopener">ted.com ↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Further reading · Art &amp; Culture student reader</span>
+      <span>Updated May 2026</span>
+    </footer>
+  </div>
+</body>
+</html>
